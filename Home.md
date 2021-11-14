@@ -1,3 +1,3 @@
 **Welcome to the portfolio wiki!**
 
-Website URL: http://www.rajendrapalled.github.io/portfolio/index.html
+Website URL: https://rajendrapalled.github.io/portfolio/
